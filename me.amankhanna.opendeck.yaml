@@ -17,6 +17,7 @@ finish-args:
   - --share=network
   - --talk-name=org.freedesktop.Flatpak # Host command access is required to invoke Wine and Node, but only if the user has and wants to have them installed.
   - --talk-name=org.kde.StatusNotifierWatcher
+  - --talk-name=org.kde.kstatsd # KSystemStats access for KDE system-monitoring plugins
   - --filesystem=xdg-run/tray-icon:create
   - --talk-name=org.mpris.MediaPlayer2.*
 
