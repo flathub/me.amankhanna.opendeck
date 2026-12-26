@@ -26,12 +26,12 @@ modules:
     buildsystem: simple
     sources:
       - type: file
-        url: https://github.com/nekename/OpenDeck/releases/download/v2.14.3/opendeck_2.14.3_amd64.deb
-        sha256: 436036424d39ced7351057520c564669e8dc1af6d01c72fa1763c7b21a528d7c
+        url: https://github.com/nekename/OpenDeck/releases/download/v2.14.4/opendeck_2.14.4_amd64.deb
+        sha256: d42744fc026d6c06cf04371a95d5585fdac0ec3e6e53188e6def4ebd57e20322
         only-arches: [ x86_64 ]
       - type: file
-        url: https://github.com/nekename/OpenDeck/releases/download/v2.14.3/opendeck_2.14.3_arm64.deb
-        sha256: 399225e8183943a819f8bfe5255020c6d73845d4c4a87c4b273d79eab15b8473
+        url: https://github.com/nekename/OpenDeck/releases/download/v2.14.4/opendeck_2.14.4_arm64.deb
+        sha256: aa06924cd0f508b85c6b30c1175876f2ed5ef98b5f225b35fd0765f2142c9cfc
         only-arches: [ aarch64 ]
     build-commands:
       - ar -x *.deb
